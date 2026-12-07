@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" font-family="Inter, Segoe UI, Arial, sans-serif">
+  <defs>
+    <radialGradient id="studioGlow" cx="50%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="65%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#050811"/>
+    </radialGradient>
+    <linearGradient id="boardGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141a24"/>
+      <stop offset="50%" stop-color="#0e131b"/>
+      <stop offset="100%" stop-color="#090d14"/>
+    </linearGradient>
+    <linearGradient id="goldPad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="55%" stop-color="#eab308"/>
+      <stop offset="100%" stop-color="#a16207"/>
+    </linearGradient>
+    <linearGradient id="glassBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fb923c" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#ea580c" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#7c2d12" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="resBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#93c5fd"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <filter id="dropShadow" x="-15%" y="-15%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#000000" flood-opacity="0.75"/>
+    </filter>
+    <filter id="compShadow" x="-20%" y="-20%" width="150%" height="150%">
+      <feDropShadow dx="2" dy="5" stdDeviation="4" flood-color="#000000" flood-opacity="0.65"/>
+    </filter>
+  </defs>
+
+  <!-- Studio backdrop -->
+  <rect width="1200" height="560" rx="16" fill="url(#studioGlow)"/>
+  <!-- Subtle ambient rim lights -->
+  <ellipse cx="320" cy="140" rx="280" ry="120" fill="#06b6d4" opacity="0.06"/>
+  <ellipse cx="890" cy="410" rx="300" ry="130" fill="#f59e0b" opacity="0.06"/>
+
+  <!-- Left info panel -->
+  <g transform="translate(52, 92)">
+    <rect x="0" y="0" width="132" height="26" rx="13" fill="#0f172a" stroke="#38bdf8" stroke-width="1.2"/>
+    <text x="66" y="17" text-anchor="middle" fill="#7dd3fc" font-size="11.5" font-weight="700" letter-spacing="0.8">CLASS AB AUDIO</text>
+    <text x="0" y="72" fill="#f8fafc" font-size="36" font-weight="800">Discrete Class AB</text>
+    <text x="0" y="114" fill="#38bdf8" font-size="36" font-weight="800">Audio Amplifier</text>
+    <text x="0" y="152" fill="#94a3b8" font-size="15">Complementary 2N3904 / 2N3906 Push-Pull Stage</text>
+    <text x="0" y="175" fill="#94a3b8" font-size="15">1N4148 Diode Biasing · 10 V Single-Supply · 2-Layer PCB</text>
+
+    <!-- Key metrics cards -->
+    <g transform="translate(0, 215)">
+      <rect x="0" y="0" width="132" height="72" rx="10" fill="#111827" stroke="#1e293b" stroke-width="1.5"/>
+      <text x="16" y="25" fill="#94a3b8" font-size="11" font-weight="600">EFFICIENCY (SIM)</text>
+      <text x="16" y="54" fill="#34d399" font-size="24" font-weight="800">82.4%</text>
+
+      <rect x="148" y="0" width="132" height="72" rx="10" fill="#111827" stroke="#1e293b" stroke-width="1.5"/>
+      <text x="164" y="25" fill="#94a3b8" font-size="11" font-weight="600">LOWER CUTOFF</text>
+      <text x="164" y="54" fill="#38bdf8" font-size="24" font-weight="800">18.5 Hz</text>
+
+      <rect x="296" y="0" width="132" height="72" rx="10" fill="#111827" stroke="#1e293b" stroke-width="1.5"/>
+      <text x="312" y="25" fill="#94a3b8" font-size="11" font-weight="600">SUPPLY / LOAD</text>
+      <text x="310" y="53" fill="#fbbf24" font-size="20" font-weight="800">10V / 100Ω</text>
+    </g>
+    <text x="0" y="330" fill="#64748b" font-size="11.5">Conceptual 2-layer PCB visualization based on the Eagle layout</text>
+  </g>
+
+  <!-- Right: Stylized Matte-Black ENIG PCB Board -->
+  <g transform="translate(555, 68)" filter="url(#dropShadow)">
+    <!-- Board thickness edge -->
+    <rect x="4" y="8" width="585" height="415" rx="18" fill="#1f2937"/>
+    <!-- Main matte-black solder mask -->
+    <rect x="0" y="0" width="585" height="415" rx="18" fill="url(#boardGrad)" stroke="#334155" stroke-width="1.5"/>
+
+    <!-- Mounting holes -->
+    <g>
+      <circle cx="26" cy="26" r="11" fill="url(#goldPad)"/><circle cx="26" cy="26" r="6" fill="#0b1120"/>
+      <circle cx="559" cy="26" r="11" fill="url(#goldPad)"/><circle cx="559" cy="26" r="6" fill="#0b1120"/>
+      <circle cx="26" cy="389" r="11" fill="url(#goldPad)"/><circle cx="26" cy="389" r="6" fill="#0b1120"/>
+      <circle cx="559" cy="389" r="11" fill="url(#goldPad)"/><circle cx="559" cy="389" r="6" fill="#0b1120"/>
+    </g>
+
+    <!-- Bottom layer traces (cyan, translucent through FR4) -->
+    <g stroke="#06b6d4" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.68">
+      <!-- Q2 pin3 to Q1 pin1/top -->
+      <polyline points="262,82 220,120 190,152"/>
+      <!-- Q1 collector/emitter trace down to D1 right pad -->
+      <polyline points="195,180 265,248 265,355"/>
+      <!-- Q1 to D2 left pad -->
+      <polyline points="195,180 342,332"/>
+    </g>
+
+    <!-- Top layer traces (copper/crimson-gold) -->
+    <g stroke="#ef4444" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.88">
+      <!-- Q2 pin1 to R1 -->
+      <polyline points="278,66 392,66 445,118"/>
+      <!-- Q2 pin2 to R1 bottom -->
+      <polyline points="295,82 325,112 445,112"/>
+      <!-- Q2 to Q1 -->
+      <polyline points="262,82 195,152"/>
+      <!-- R3 to R2 & Q1 -->
+      <polyline points="100,156 100,192 120,212 120,232"/>
+      <polyline points="155,156 178,156"/>
+      <polyline points="120,232 180,180"/>
+      <!-- C1 to D1 left pad -->
+      <polyline points="168,302 168,325 192,355"/>
+      <!-- D1 right pad to D2 right pad -->
+      <polyline points="265,355 340,355 362,332 415,332"/>
+    </g>
+
+    <!-- Silkscreen labels -->
+    <g fill="#cbd5e1" font-size="13" font-weight="700" font-family="monospace">
+      <text x="322" y="64">Q2</text>
+      <text x="322" y="80" fill="#94a3b8" font-size="11.5">2N3904</text>
+      <text x="458" y="102">R1</text>
+      <text x="458" y="146" fill="#94a3b8" font-size="11.5">1k</text>
+      <text x="108" y="132">R3</text>
+      <text x="105" y="218">R2</text>
+      <text x="105" y="262" fill="#94a3b8" font-size="11.5">1k</text>
+      <text x="235" y="166">Q1</text>
+      <text x="235" y="182" fill="#94a3b8" font-size="11.5">2N3906</text>
+      <text x="155" y="278">C1</text>
+      <text x="155" y="328" fill="#94a3b8" font-size="11.5">10uF</text>
+      <text x="215" y="336">D1</text>
+      <text x="200" y="382" fill="#94a3b8" font-size="11">1N4148</text>
+      <text x="368" y="313">D2</text>
+      <text x="358" y="358" fill="#94a3b8" font-size="11">1N4148</text>
+      <text x="395" y="392" fill="#64748b" font-size="11">REV 1.0 · CLASS AB</text>
+    </g>
+
+    <!-- Components (with gold pads & shadows) -->
+    <!-- Q2 TO-92 -->
+    <g transform="translate(278, 76)" filter="url(#compShadow)">
+      <circle cx="-16" cy="6" r="8" fill="url(#goldPad)"/><circle cx="-16" cy="6" r="3" fill="#0b1120"/>
+      <circle cx="0" cy="-10" r="8" fill="url(#goldPad)"/><circle cx="0" cy="-10" r="3" fill="#0b1120"/>
+      <circle cx="16" cy="6" r="8" fill="url(#goldPad)"/><circle cx="16" cy="6" r="3" fill="#0b1120"/>
+      <path d="M -22,12 A 24,24 0 1,1 22,12 Z" fill="#1f2937" stroke="#475569" stroke-width="1.5"/>
+      <text x="0" y="2" text-anchor="middle" fill="#94a3b8" font-size="8" font-family="monospace">2N3904</text>
+    </g>
+
+    <!-- Q1 TO-92 -->
+    <g transform="translate(195, 166)" filter="url(#compShadow)">
+      <circle cx="-16" cy="6" r="8" fill="url(#goldPad)"/><circle cx="-16" cy="6" r="3" fill="#0b1120"/>
+      <circle cx="0" cy="-10" r="8" fill="url(#goldPad)"/><circle cx="0" cy="-10" r="3" fill="#0b1120"/>
+      <circle cx="16" cy="6" r="8" fill="url(#goldPad)"/><circle cx="16" cy="6" r="3" fill="#0b1120"/>
+      <path d="M -22,12 A 24,24 0 1,1 22,12 Z" fill="#1f2937" stroke="#475569" stroke-width="1.5"/>
+      <text x="0" y="2" text-anchor="middle" fill="#94a3b8" font-size="8" font-family="monospace">2N3906</text>
+    </g>
+
+    <!-- R3 Axial 100 Ohm -->
+    <g transform="translate(128, 156)" filter="url(#compShadow)">
+      <circle cx="-36" cy="0" r="8" fill="url(#goldPad)"/><circle cx="-36" cy="0" r="3" fill="#0b1120"/>
+      <circle cx="36" cy="0" r="8" fill="url(#goldPad)"/><circle cx="36" cy="0" r="3" fill="#0b1120"/>
+      <line x1="-36" y1="0" x2="36" y2="0" stroke="#cbd5e1" stroke-width="3"/>
+      <rect x="-20" y="-9" width="40" height="18" rx="5" fill="url(#resBody)" stroke="#1e40af" stroke-width="1"/>
+      <rect x="-12" y="-9" width="4" height="18" fill="#78350f"/>
+      <rect x="-4" y="-9" width="4" height="18" fill="#111827"/>
+      <rect x="4" y="-9" width="4" height="18" fill="#78350f"/>
+      <rect x="13" y="-9" width="3" height="18" fill="#eab308"/>
+    </g>
+
+    <!-- R1 SMD -->
+    <g transform="translate(445, 115)" filter="url(#compShadow)">
+      <rect x="-22" y="-12" width="14" height="24" rx="2" fill="url(#goldPad)"/>
+      <rect x="8" y="-12" width="14" height="24" rx="2" fill="url(#goldPad)"/>
+      <rect x="-13" y="-10" width="26" height="20" rx="2" fill="#111827" stroke="#334155"/>
+      <text x="0" y="4" text-anchor="middle" fill="#e2e8f0" font-size="9" font-family="monospace">102</text>
+    </g>
+
+    <!-- R2 SMD -->
+    <g transform="translate(120, 232)" filter="url(#compShadow)">
+      <rect x="-22" y="-12" width="14" height="24" rx="2" fill="url(#goldPad)"/>
+      <rect x="8" y="-12" width="14" height="24" rx="2" fill="url(#goldPad)"/>
+      <rect x="-13" y="-10" width="26" height="20" rx="2" fill="#111827" stroke="#334155"/>
+      <text x="0" y="4" text-anchor="middle" fill="#e2e8f0" font-size="9" font-family="monospace">102</text>
+    </g>
+
+    <!-- C1 SMD Capacitor -->
+    <g transform="translate(168, 298)" filter="url(#compShadow)">
+      <rect x="-22" y="-12" width="13" height="24" rx="2" fill="url(#goldPad)"/>
+      <rect x="9" y="-12" width="13" height="24" rx="2" fill="url(#goldPad)"/>
+      <rect x="-13" y="-10" width="26" height="20" rx="2" fill="#d97706" stroke="#b45309"/>
+    </g>
+
+    <!-- D1 DO-35 Glass Diode -->
+    <g transform="translate(228, 355)" filter="url(#compShadow)">
+      <circle cx="-36" cy="0" r="8" fill="url(#goldPad)"/><circle cx="-36" cy="0" r="3" fill="#0b1120"/>
+      <circle cx="36" cy="0" r="8" fill="url(#goldPad)"/><circle cx="36" cy="0" r="3" fill="#0b1120"/>
+      <line x1="-36" y1="0" x2="36" y2="0" stroke="#cbd5e1" stroke-width="3"/>
+      <rect x="-17" y="-8" width="34" height="16" rx="4" fill="url(#glassBody)" stroke="#fdba74" stroke-width="0.8"/>
+      <rect x="-13" y="-8" width="5" height="16" fill="#0f172a"/>
+    </g>
+
+    <!-- D2 DO-35 Glass Diode -->
+    <g transform="translate(378, 332)" filter="url(#compShadow)">
+      <circle cx="-36" cy="0" r="8" fill="url(#goldPad)"/><circle cx="-36" cy="0" r="3" fill="#0b1120"/>
+      <circle cx="36" cy="0" r="8" fill="url(#goldPad)"/><circle cx="36" cy="0" r="3" fill="#0b1120"/>
+      <line x1="-36" y1="0" x2="36" y2="0" stroke="#cbd5e1" stroke-width="3"/>
+      <rect x="-17" y="-8" width="34" height="16" rx="4" fill="url(#glassBody)" stroke="#fdba74" stroke-width="0.8"/>
+      <rect x="-13" y="-8" width="5" height="16" fill="#0f172a"/>
+    </g>
+  </g>
+</svg>

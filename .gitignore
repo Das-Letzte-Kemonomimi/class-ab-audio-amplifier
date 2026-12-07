@@ -1,0 +1,17 @@
+# LTspice simulation outputs
+*.raw
+*.log
+*.fft
+*.op.raw
+*.net
+
+# Eagle backups and temporary files
+*.b#*
+*.s#*
+*.lck
+*.epf
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*~
